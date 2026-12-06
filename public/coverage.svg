@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 495" fill="none">
+<defs>
+ <linearGradient id="edge" x1="142" y1="97" x2="453" y2="384" gradientUnits="userSpaceOnUse"><stop stop-color="#d2efff"/><stop offset=".28" stop-color="#619bfc"/><stop offset=".7" stop-color="#234fb8"/><stop offset="1" stop-color="#80b5ff"/></linearGradient>
+ <linearGradient id="face" x1="198" y1="91" x2="369" y2="407" gradientUnits="userSpaceOnUse"><stop stop-color="#5ea1fd"/><stop offset=".34" stop-color="#275bc1"/><stop offset=".7" stop-color="#132f73"/><stop offset="1" stop-color="#0c1c43"/></linearGradient>
+ <linearGradient id="glass" x1="190" y1="140" x2="400" y2="310" gradientUnits="userSpaceOnUse"><stop stop-color="#b8dfff" stop-opacity=".29"/><stop offset="1" stop-color="#85bcff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="check" x1="235" y1="211" x2="342" y2="275" gradientUnits="userSpaceOnUse"><stop stop-color="#fafcff"/><stop offset="1" stop-color="#8bc0ff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#367bf3" stop-opacity=".55"/><stop offset="1" stop-color="#367bf3" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26V0h26" stroke="#b4d2fb" stroke-opacity=".11"/></pattern>
+ <mask id="fade"><ellipse cx="295" cy="245" rx="281" ry="232" fill="url(#glow)"/></mask>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="8" dy="20" stdDeviation="20" flood-color="#030c23" flood-opacity=".75"/></filter>
+</defs>
+<ellipse cx="300" cy="246" rx="273" ry="218" fill="url(#glow)"/>
+<path d="M0 0h580v495H0z" fill="url(#grid)" mask="url(#fade)"/>
+<g stroke="#90baff" stroke-opacity=".28">
+ <ellipse cx="304" cy="245" rx="231" ry="168" transform="rotate(-19 304 245)"/>
+ <ellipse cx="304" cy="245" rx="240" ry="192" transform="rotate(29 304 245)" stroke-dasharray="3 7"/>
+ <path d="M24 248h529M299 26v441" stroke-dasharray="2 7"/>
+</g>
+<g fill="#87b6ff"><circle cx="89" cy="239" r="4"/><circle cx="470" cy="128" r="4"/><circle cx="433" cy="394" r="3"/><circle cx="140" cy="120" r="2"/><circle cx="508" cy="297" r="2"/></g>
+<g filter="url(#shadow)">
+ <path d="M302 74c40 25 81 43 131 48v113c0 82-56 139-126 183l-26-13c-68-42-111-99-111-171V131c50-10 92-31 132-57Z" fill="#173676" stroke="#4372c8" stroke-width="2"/>
+ <path d="M285 66c45 29 88 45 139 52v105c0 82-56 140-132 184-76-41-130-95-130-176V125c47-9 87-27 123-59Z" fill="url(#edge)"/>
+ <path d="M286 78c42 27 84 42 127 49v95c0 76-52 131-121 173-69-40-119-91-119-164V134c44-10 81-28 113-56Z" fill="url(#face)" stroke="#a1caff" stroke-opacity=".6"/>
+ <path d="M287 101c35 22 70 36 105 43v77c0 64-42 112-100 151-60-37-98-82-98-142v-80c35-10 66-26 93-49Z" fill="url(#glass)" stroke="#b0d1ff" stroke-opacity=".47"/>
+ <path d="M175 230v-94c43-10 80-28 111-55 23 15 47 27 70 35-76 18-136 61-181 114Z" fill="#b7dbff" fill-opacity=".19"/>
+ <path d="m241 235 34 34 67-75" stroke="#102c69" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" transform="translate(3 6)"/>
+ <path d="m241 235 34 34 67-75" stroke="url(#check)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g stroke="#a2caff" stroke-width="1.4" stroke-opacity=".85"><path d="M85 168v18m-9-9h18M474 323v20m-10-10h20M376 61v12m-6-6h12"/></g>
+</svg>

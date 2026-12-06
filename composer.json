@@ -1,0 +1,27 @@
+{
+  "name": "college/insureai",
+  "description": "Учебный страховой сервис InsureAI",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "ext-mbstring": "*",
+    "ext-pdo_sqlite": "*",
+    "laravel/framework": "^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Database\\Seeders\\": "database/seeders/"
+    }
+  },
+  "config": {
+    "platform": {
+      "php": "8.2.36"
+    },
+    "preferred-install": "dist",
+    "sort-packages": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
