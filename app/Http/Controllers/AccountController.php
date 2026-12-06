@@ -30,7 +30,11 @@ class AccountController extends Controller
             'password' => ['required', 'string', 'max:72'],
         ]);
 
-        if (!Auth::attempt($data)) {
+        $localOnly = !$request->attributes->getBoolean('local_demo')
+            && (strcasecmp($data['email'], 'demo@insureai.test') === 0
+                || $data['password'] === 'Demo12345!');
+
+        if ($localOnly || !Auth::attempt($data)) {
             return back()->withErrors(['email' => 'Проверьте почту и пароль.'])->onlyInput('email');
         }
 

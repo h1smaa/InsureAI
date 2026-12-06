@@ -5,8 +5,8 @@ if (demoButton) {
     demoButton.addEventListener('click', () => {
         const email = document.querySelector('input[name="email"]');
         const password = document.querySelector('input[name="password"]');
-        email.value = 'demo@insureai.test';
-        password.value = 'Demo12345!';
+        email.value = demoButton.dataset.email;
+        password.value = demoButton.dataset.password;
         password.focus();
     });
 }

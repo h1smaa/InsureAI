@@ -6,7 +6,7 @@
     <title>{{ $title ?? 'Страхование онлайн' }} | InsureAI</title>
     <link rel="icon" href="{{ asset('shield.svg') }}" type="image/svg+xml">
     <link rel="stylesheet" href="{{ asset('app.css') }}?v=3">
-    <script src="{{ asset('app.js') }}?v=3" defer></script>
+    <script src="{{ asset('app.js') }}?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>

@@ -32,8 +32,10 @@
         </form>
         @if($mode === 'login')
             <p class="auth-switch">Впервые здесь? <a class="text-link" href="{{ route('register') }}">Зарегистрироваться</a></p>
-            <div class="demo"><p>Демонстрационный аккаунт</p><p><code>demo@insureai.test</code><br><code>Demo12345!</code></p>
-            <button class="button outline" type="button" data-demo hidden>Заполнить данные</button></div>
+            @if(request()->attributes->getBoolean('local_demo'))
+                <div class="demo"><p>Демонстрационный аккаунт</p><p><code>demo@insureai.test</code><br><code>Demo12345!</code></p>
+                <button class="button outline" type="button" data-demo data-email="demo@insureai.test" data-password="Demo12345!" hidden>Заполнить данные</button></div>
+            @endif
         @elseif($mode === 'register')
             <p class="auth-switch">Уже есть аккаунт? <a class="text-link" href="{{ route('login') }}">Войти</a></p>
         @endif
